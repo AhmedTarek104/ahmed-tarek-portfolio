@@ -1,0 +1,97 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  margin-bottom: 60px;
+}
+
+.skills-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-group--spaced {
+  margin-top: 32px;
+}
+
+.skill-group-title {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #CC0000;
+  margin: 0 0 12px 0;
+}
+
+/* Logo tile row */
+.skill-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.skill-tile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  cursor: default;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.skill-tile:hover {
+  transform: translateY(-3px);
+  border-color: #CC0000;
+}
+
+.skill-tile-icon {
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+}
+
+.skill-tile-name {
+  font-size: 12px;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+/* Text skill list */
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-item {
+  display: flex;
+  align-items: baseline;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.8;
+}
+
+.skill-bullet {
+  color: #CC0000;
+  margin-right: 8px;
+  flex-shrink: 0;
+  font-size: 8px;
+  position: relative;
+  top: -1px;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .skill-group--spaced {
+    margin-top: 32px;
+  }
+}
