@@ -30,14 +30,12 @@ export default function Hero() {
           <button className="btn-ghost" onClick={() => scrollTo('projects')}>
             View My Work
           </button>
-          <a
+          <button
             className="btn-ghost"
-            href="/Ahmed_Tarek_Resume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={() => window.open('/Ahmed_Tarek_Resume.pdf', '_blank')}
           >
             View Resume →
-          </a>
+          </button>
         </div>
       </div>
 
